@@ -1,1 +1,17 @@
 venv/\n___pycache___/\n*.pyc\n.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+venv/
+env/
+
+# Virtual environments
+.venv/
+.env
+
+# General
+.DS_Store
+Thumbs.db
