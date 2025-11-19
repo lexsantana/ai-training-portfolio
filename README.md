@@ -1,7 +1,7 @@
 # AI Training Portfolio
 
 This repository contains examples of tasks related to AI Training and LLM Evaluation.  
-Here I demonstrate abilities required for platforms such as Scale AI, Outlier, Surge AI, DataAnnotation, OneForma and others.
+Here I demonstrate abilities required for jobs in AI Training and Python Coding. 
 
 The goal of this portfolio is to show:
 - Clear and concise reasoning  
@@ -37,7 +37,7 @@ This structure is meant to simulate the real tasks found in AI Training tests.
 
 ---
 
-## 🔧 Technologies (optional)
+## 🔧 Technologies
 
 - Python (for basic debugging and simple scripts)
 - Markdown for documentation
